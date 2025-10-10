@@ -6,6 +6,10 @@ class Patterns:
     Collection of pattern printing problems
     """
 
+    def printSomething(self, n: int) -> None:
+        for i in range(n):
+            print("Hello, world!")
+
     def printSquare(self, n: int) -> None:
         """
         Problem: Print Square Pattern
